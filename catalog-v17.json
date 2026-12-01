@@ -1,0 +1,4597 @@
+{
+  "version": 1,
+  "catalogVersion": 17,
+  "webtoons": [
+    {
+      "id": "novel_gutenberg_201",
+      "title": "플랫랜드",
+      "category": "소설",
+      "progressUnit": "쪽",
+      "platform": "프로젝트 구텐베르크",
+      "days": [],
+      "status": "모름",
+      "url": "https://www.gutenberg.org/ebooks/201",
+      "sourceUrl": "https://www.gutenberg.org/ebooks/201",
+      "tags": [
+        "고전",
+        "SF"
+      ],
+      "metadataNote": "에드윈 애벗 애벗 · 영어 원문"
+    },
+    {
+      "id": "naver_844058",
+      "title": "신체",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=844058",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=844058",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_844058.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "엄세윤 / 정썸머 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_853278",
+      "title": "나의 경험",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        4
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=853278",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=853278",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_853278.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "윤박 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_832677",
+      "title": "절대군림",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        6
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=832677",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=832677",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_832677.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "박시대 / 장영훈"
+    },
+    {
+      "id": "naver_822657",
+      "title": "환생천마",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=822657",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=822657",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_822657.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "JP / 부겸 / 장영훈"
+    },
+    {
+      "id": "naver_841624",
+      "title": "오! 나의 교주님",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        2,
+        5
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=841624",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=841624",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_841624.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "김꿀빨, 김완두 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_812354",
+      "title": "육아일기",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        4,
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=812354",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=812354",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_812354.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "자까"
+    },
+    {
+      "id": "naver_836848",
+      "title": "44교시 생존수업",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        2
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=836848",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=836848",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_836848.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "상C"
+    },
+    {
+      "id": "naver_846109",
+      "title": "싸이코패스 in 무림",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        3
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=846109",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=846109",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_846109.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "김언 / 송범규 / 곤붕 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_836052",
+      "title": "마흔 즈음에",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        4
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=836052",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=836052",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_836052.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "서쿤스"
+    },
+    {
+      "id": "naver_848000",
+      "title": "범죄도시0",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=848000",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=848000",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_848000.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "박태준 / 정종택"
+    },
+    {
+      "id": "naver_832703",
+      "title": "시한부 천재가 살아남는 법",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=832703",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=832703",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_832703.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "JP / 윤승기 / 청시소"
+    },
+    {
+      "id": "naver_838002",
+      "title": "종말이 찾아왔다",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        3
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=838002",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=838002",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_838002.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "전선욱"
+    },
+    {
+      "id": "naver_846883",
+      "title": "만취남녀",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        6
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=846883",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=846883",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_846883.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "금 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_852498",
+      "title": "럭키비치",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        4,
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=852498",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=852498",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_852498.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "MAJOR, 약수 / 약수 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_840014",
+      "title": "샤MONEY즘",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=840014",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=840014",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_840014.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "나락 / 영기"
+    },
+    {
+      "id": "naver_854589",
+      "title": "조의 영역: 여의도",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        3
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=854589",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=854589",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_854589.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "조석"
+    },
+    {
+      "id": "naver_827190",
+      "title": "시든 꽃에 눈물을",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        6
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=827190",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=827190",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_827190.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "개 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_839568",
+      "title": "권왕환생",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=839568",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=839568",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_839568.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "최진형 / 도나스 / 유진성"
+    },
+    {
+      "id": "naver_796075",
+      "title": "절대검감",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=796075",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=796075",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_796075.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "김두루미 / 티아이 / 한중월야"
+    },
+    {
+      "id": "naver_847135",
+      "title": "쪽팔려게임",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        3
+      ],
+      "status": "휴재",
+      "url": "https://comic.naver.com/webtoon/list?titleId=847135",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=847135",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_847135.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "봉수 / 다이"
+    },
+    {
+      "id": "naver_840687",
+      "title": "태존비록",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=840687",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=840687",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_840687.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "김꿀빨 / 레드훅 / 비가"
+    },
+    {
+      "id": "naver_833702",
+      "title": "파브르 in 사천당가",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=833702",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=833702",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_833702.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "지대공마법소년 / 크라켄 / 에르훗"
+    },
+    {
+      "id": "naver_850211",
+      "title": "제물 투표",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        2
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=850211",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=850211",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_850211.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "이아거"
+    },
+    {
+      "id": "naver_834502",
+      "title": "천마는 조용히 살고싶다",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        3
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=834502",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=834502",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_834502.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "기제마, 전명우 / 슬우 / 김강현"
+    },
+    {
+      "id": "naver_849611",
+      "title": "모든걸 기억하는 천재무사",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=849611",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=849611",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_849611.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "Omin / 모기향 / 적설목"
+    },
+    {
+      "id": "naver_843116",
+      "title": "포그랜드",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        2
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=843116",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=843116",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_843116.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "POGO · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_842465",
+      "title": "네가 사는 그 집",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        5
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=842465",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=842465",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_842465.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "석우 / 해바다 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_845711",
+      "title": "둘째에게",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        6
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=845711",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=845711",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_845711.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "고태호 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_832566",
+      "title": "2회차 환관이 남성을 되찾음",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=832566",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=832566",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_832566.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "LICO / 포스스튜디오 / 노빠꾸맨 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_855893",
+      "title": "우리들의 속사정",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=855893",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=855893",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_855893.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "강문송 / 아와와 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_844519",
+      "title": "예쁨 컬렉션",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        2
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=844519",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=844519",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_844519.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "김이연 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_855153",
+      "title": "드래곤 여친이 귀환했다",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        3
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=855153",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=855153",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_855153.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "LICO / 뚠딴 / 세칸"
+    },
+    {
+      "id": "naver_746857",
+      "title": "무사만리행",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        4
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=746857",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=746857",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_746857.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "운 / 배민기"
+    },
+    {
+      "id": "naver_844063",
+      "title": "악당들의 후원자가 되었다",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        5
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=844063",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=844063",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_844063.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "LICO / 조겐 / 봄한방울"
+    },
+    {
+      "id": "naver_772853",
+      "title": "나태 공자, 노력 천재 되다",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        6
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=772853",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=772853",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_772853.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "doip / 도도문 / 이등별"
+    },
+    {
+      "id": "naver_805193",
+      "title": "천화서고 대공자",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=805193",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=805193",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_805193.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "128 / MIDNIGHT STUDIO / 김현영"
+    },
+    {
+      "id": "naver_822573",
+      "title": "귀촌리",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=822573",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=822573",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_822573.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "황양 / 이대한"
+    },
+    {
+      "id": "naver_848349",
+      "title": "양치기 마법사",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        2
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=848349",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=848349",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_848349.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "박만사, 김꿀빨 / YU / 수박복숭아"
+    },
+    {
+      "id": "naver_804862",
+      "title": "백XX",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        3
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=804862",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=804862",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_804862.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "박만사, 병장 / 펀치킥"
+    },
+    {
+      "id": "naver_837486",
+      "title": "풍작이에요, 마왕님!",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        4
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=837486",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=837486",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_837486.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "이현민 / 여강현 / 문백경"
+    },
+    {
+      "id": "naver_765804",
+      "title": "A.I. 닥터",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        5
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=765804",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=765804",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_765804.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "ZAINO / 쿠큐 / 한산이가"
+    },
+    {
+      "id": "naver_855719",
+      "title": "대기업 탈출일지",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        6
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=855719",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=855719",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_855719.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "요다"
+    },
+    {
+      "id": "naver_845508",
+      "title": "하남자의 탑 공략법",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=845508",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=845508",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_845508.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "표표 / 플랜에이 / 꾸찌꾸찌"
+    },
+    {
+      "id": "naver_847541",
+      "title": "천씨세가의 망나니가 되었다",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        2
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=847541",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=847541",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_847541.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "오수휘 / 백몽"
+    },
+    {
+      "id": "naver_834033",
+      "title": "썰:관계주의",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        3
+      ],
+      "status": "휴재",
+      "url": "https://comic.naver.com/webtoon/list?titleId=834033",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=834033",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_834033.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "이삼 / 장버들 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_852845",
+      "title": "전직지존",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        4
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=852845",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=852845",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_852845.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "KHJ / 손민 / 장영훈"
+    },
+    {
+      "id": "naver_845646",
+      "title": "두 얼굴",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        5
+      ],
+      "status": "휴재",
+      "url": "https://comic.naver.com/webtoon/list?titleId=845646",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=845646",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_845646.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "신도로 / 캔라 · 19세 이상 이용가"
+    },
+    {
+      "id": "naver_801475",
+      "title": "세레나",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        6
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=801475",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=801475",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_801475.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "정이나"
+    },
+    {
+      "id": "naver_852765",
+      "title": "프롤로그에서 30년이 흘렀다",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        7
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=852765",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=852765",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_852765.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "기린그린 / 맠엘라하"
+    },
+    {
+      "id": "naver_853709",
+      "title": "생존지상주의",
+      "category": "웹툰",
+      "progressUnit": "화",
+      "platform": "네이버웹툰",
+      "days": [
+        1
+      ],
+      "status": "연재 중",
+      "url": "https://comic.naver.com/webtoon/list?titleId=853709",
+      "sourceUrl": "https://comic.naver.com/webtoon/list?titleId=853709",
+      "coverUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/covers/naver_853709.jpg",
+      "tags": [],
+      "checkedAt": "2026-11-07",
+      "metadataNote": "토이 / 싱싱"
+    },
+    {
+      "id": "book_001",
+      "title": "정의란 무엇인가",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/c/cd/Justice%2C_what%27s_the_right_thing_to_do.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Justice%3A_What%27s_the_Right_Thing_to_Do%3F",
+      "originalTitle": "Justice: What's the Right Thing to Do?",
+      "imageName": "Justice,_what's_the_right_thing_to_do.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=1674101",
+      "coverAsset": "covers/book_001.webp",
+      "tags": [
+        "철학",
+        "사회"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=1674101"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 정의란 무엇인가. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_002",
+      "title": "사피엔스",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Sapiens-_A_Brief_History_of_Humankind.png/330px-Sapiens-_A_Brief_History_of_Humankind.png",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Sapiens%3A_A_Brief_History_of_Humankind",
+      "originalTitle": "Sapiens: A Brief History of Humankind",
+      "imageName": "Sapiens-_A_Brief_History_of_Humankind.png",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=9350272",
+      "coverAsset": "covers/book_002.webp",
+      "tags": [
+        "역사",
+        "인류"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=9350272"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 사피엔스 (유인원에서 사이보그까지, 인간 역사의 대담하고 위대한 질문). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_003",
+      "title": "호모 데우스",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/7/73/Homo_Deus.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Homo_Deus%3A_A_Brief_History_of_Tomorrow",
+      "originalTitle": "Homo Deus: A Brief History of Tomorrow",
+      "imageName": "Homo_Deus.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=12548811",
+      "coverAsset": "covers/book_003.webp",
+      "tags": [
+        "미래",
+        "인류"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=12548811"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 호모 데우스 (미래의 역사). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_004",
+      "title": "21세기를 위한 21가지 제언",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/5/5e/21_Lessons_for_the_21st_Century.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/21_Lessons_for_the_21st_Century",
+      "originalTitle": "21 Lessons for the 21st Century",
+      "imageName": "21_Lessons_for_the_21st_Century.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3610160",
+      "coverAsset": "covers/book_004.webp",
+      "tags": [
+        "사회",
+        "미래"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3610160"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 21세기를 위한 21가지 제언 (더 나은 오늘은 어떻게 가능한가). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_005",
+      "title": "총, 균, 쇠",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/f/fc/Ggas_human_soc.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Guns%2C_Germs%2C_and_Steel",
+      "originalTitle": "Guns, Germs, and Steel",
+      "imageName": "Ggas_human_soc.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_005.webp",
+      "tags": [
+        "역사",
+        "문명"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_006",
+      "title": "죽음의 수용소에서",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/c/cf/Trotzdem_Ja_zum_Leben_sagen_%28Viktor_Frankl_novel%29_cover.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning",
+      "originalTitle": "Man's Search for Meaning",
+      "imageName": "Trotzdem_Ja_zum_Leben_sagen_(Viktor_Frankl_novel)_cover.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=5311215",
+      "coverAsset": "covers/book_006.webp",
+      "tags": [
+        "심리",
+        "회고록"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=5311215"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지 확인: 빅터 프랭클의 죽음의 수용소에서. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_007",
+      "title": "이기적 유전자",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_Selfish_Gene3.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Selfish_Gene",
+      "originalTitle": "The Selfish Gene",
+      "imageName": "The_Selfish_Gene3.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3965170",
+      "coverAsset": "covers/book_007.webp",
+      "tags": [
+        "과학",
+        "진화"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3965170"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 이기적 유전자 (40주년 기념판). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_008",
+      "title": "코스모스",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/91/Cosmos_book.gif",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Cosmos_%28Sagan_book%29",
+      "originalTitle": "Cosmos (Sagan book)",
+      "imageName": "Cosmos_book.gif",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=2719109",
+      "coverAsset": "covers/book_008.webp",
+      "tags": [
+        "과학",
+        "우주"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=2719109"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 코스모스. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_009",
+      "title": "시간의 역사",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/a3/BriefHistoryTime.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/A_Brief_History_of_Time",
+      "originalTitle": "A Brief History of Time",
+      "imageName": "BriefHistoryTime.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_009.webp",
+      "tags": [
+        "과학",
+        "우주"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_010",
+      "title": "종의 기원",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Origin_of_Species_title_page.jpg/330px-Origin_of_Species_title_page.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+      "originalTitle": "On the Origin of Species",
+      "imageName": "Origin_of_Species_title_page.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_010.webp",
+      "tags": [
+        "과학",
+        "진화"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_011",
+      "title": "침묵의 봄",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/ac/SilentSpring.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Silent_Spring",
+      "originalTitle": "Silent Spring",
+      "imageName": "SilentSpring.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=11132352",
+      "coverAsset": "covers/book_011.webp",
+      "tags": [
+        "환경",
+        "과학"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=11132352"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 침묵의 봄. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_012",
+      "title": "팩트풀니스",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/b2/Factfulness_Ten_Reasons_We%27re_Wrong_About_the_World--and_Why_Things_Are_Better_Than_You_Think.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Factfulness",
+      "originalTitle": "Factfulness",
+      "imageName": "Factfulness_Ten_Reasons_We're_Wrong_About_the_World--and_Why_Things_Are_Better_Than_You_Think.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_012.webp",
+      "tags": [
+        "통계",
+        "사회"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_013",
+      "title": "생각에 관한 생각",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/c/c1/Thinking%2C_Fast_and_Slow.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thinking%2C_Fast_and_Slow",
+      "originalTitle": "Thinking, Fast and Slow",
+      "imageName": "Thinking,_Fast_and_Slow.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=10840481",
+      "coverAsset": "covers/book_013.webp",
+      "tags": [
+        "심리",
+        "의사결정"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=10840481"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 생각에 관한 생각 (우리의 행동을 지배하는 생각의 반란!). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_014",
+      "title": "넛지",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/e/ec/Nudge-cover.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nudge_%28book%29",
+      "originalTitle": "Nudge (book)",
+      "imageName": "Nudge-cover.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=8600280",
+      "coverAsset": "covers/book_014.webp",
+      "tags": [
+        "행동경제학",
+        "심리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=8600280"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 넛지 (복잡한 세상에서 똑똑한 선택을 이끄는 힘,파이널 에디션). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_015",
+      "title": "설득의 심리학",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/431011-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=315207577",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "Influence",
+      "author": [
+        "Robert B. Cialdini"
+      ],
+      "url": "https://series.naver.com/ebook/detail.series?productNo=9794118",
+      "coverAsset": "covers/book_015.webp",
+      "sourceTitle": "설득의 심리학 1 (20주년 기념 개정증보판)",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "심리",
+        "설득"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=9794118"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 설득의 심리학 1 (사람의 마음을 사로잡는 7가지 불변의 원칙, 20주년 기념 개정증보판). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_016",
+      "title": "인간관계론",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/3/33/How-to-win-friends-and-influence-people.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/How_to_Win_Friends_and_Influence_People",
+      "originalTitle": "How to Win Friends and Influence People",
+      "imageName": "How-to-win-friends-and-influence-people.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=5971943",
+      "coverAsset": "covers/book_016.webp",
+      "tags": [
+        "자기계발",
+        "인간관계"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=5971943"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 인간관계론 (스페셜 에디션). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_017",
+      "title": "성공하는 사람들의 7가지 습관",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/a/a2/The_7_Habits_of_Highly_Effective_People.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_7_Habits_of_Highly_Effective_People",
+      "originalTitle": "The 7 Habits of Highly Effective People",
+      "imageName": "The_7_Habits_of_Highly_Effective_People.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=10000529",
+      "coverAsset": "covers/book_017.webp",
+      "tags": [
+        "자기계발",
+        "습관"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=10000529"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 성공하는 사람들의 7가지 습관 (30주년 뉴에디션). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_018",
+      "title": "아주 작은 습관의 힘",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/2/28/Atomic_Habits_book_cover.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Atomic_Habits",
+      "originalTitle": "Atomic Habits",
+      "imageName": "Atomic_Habits_book_cover.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_018.webp",
+      "tags": [
+        "자기계발",
+        "습관"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_019",
+      "title": "딥 워크",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/7988607-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=106724468",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "Deep Work",
+      "author": [
+        "Cal Newport"
+      ],
+      "url": "https://series.naver.com/ebook/detail.series?productNo=2804712",
+      "coverAsset": "covers/book_019.webp",
+      "sourceTitle": "딥 워크",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "자기계발",
+        "집중"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=2804712"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 딥 워크 (강렬한 몰입, 최고의 성과). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_020",
+      "title": "그릿",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/7438753-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=306575678",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "Grit",
+      "author": [
+        "Angela Duckworth"
+      ],
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3974280",
+      "coverAsset": "covers/book_020.webp",
+      "sourceTitle": "그릿 GRIT (골드 에디션)",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "심리",
+        "자기계발"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3974280"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 그릿(50만부 판매 기념 리커버 골드에디션). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_021",
+      "title": "마인드셋",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/746414-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=306644424",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "Mindset",
+      "author": [
+        "Carol S. Dweck"
+      ],
+      "url": "https://series.naver.com/ebook/detail.series?productNo=9229722",
+      "coverAsset": "covers/book_021.webp",
+      "sourceTitle": "마인드셋 (리커버 에디션)",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "심리",
+        "성장"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=9229722"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 마인드셋. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_022",
+      "title": "몰입",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/11041932-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=503603",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "Flow",
+      "author": [
+        "Mihaly Csikszentmihalyi"
+      ],
+      "url": "",
+      "coverAsset": "covers/book_022.webp",
+      "sourceTitle": "몰입 Flow",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "심리",
+        "몰입"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_023",
+      "title": "아웃라이어",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/e/ec/Outliers_%28book_cover%29.png",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Outliers_%28book%29",
+      "originalTitle": "Outliers (book)",
+      "imageName": "Outliers_(book_cover).png",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=4470719",
+      "coverAsset": "covers/book_023.webp",
+      "tags": [
+        "사회",
+        "성공"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=4470719"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 아웃라이어 (성공의 기회를 발견한 사람들,10주년 리커버 에디션,OUTLIERS). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_024",
+      "title": "티핑 포인트",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/7/73/Thetippingpoint.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Tipping_Point",
+      "originalTitle": "The Tipping Point",
+      "imageName": "Thetippingpoint.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=5469255",
+      "coverAsset": "covers/book_024.webp",
+      "tags": [
+        "사회",
+        "변화"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=5469255"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 티핑 포인트 (작은 아이디어는 어떻게 빅트렌드가 되는가). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_025",
+      "title": "부의 추월차선",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/7892520-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=287238196",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "The millionaire fastlane",
+      "author": [
+        "M. J. DeMarco"
+      ],
+      "url": "https://series.naver.com/ebook/detail.series?productNo=8132155",
+      "coverAsset": "covers/book_025.webp",
+      "sourceTitle": "부의 추월차선 (10주년 스페셜 에디션)",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "경제",
+        "자기계발"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=8132155"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 부의 추월차선 (부자들이 말해 주지 않는 진정한 부를 얻는 방법,10주년 스페셜 에디션). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_026",
+      "title": "부자 아빠 가난한 아빠",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/b9/Rich_Dad_Poor_Dad.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Rich_Dad_Poor_Dad",
+      "originalTitle": "Rich Dad Poor Dad",
+      "imageName": "Rich_Dad_Poor_Dad.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3521254",
+      "coverAsset": "covers/book_026.webp",
+      "tags": [
+        "경제",
+        "금융교육"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3521254"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 부자 아빠 가난한 아빠 (20주년 특별 기념판). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_027",
+      "title": "돈의 심리학",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/2/20/The_Psychology_of_Money_cover.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Psychology_of_Money",
+      "originalTitle": "The Psychology of Money",
+      "imageName": "The_Psychology_of_Money_cover.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=13652263",
+      "coverAsset": "covers/book_027.webp",
+      "tags": [
+        "경제",
+        "심리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=13652263"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 돈의 심리학 (50만 부 기념 뉴 에디션). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_028",
+      "title": "불변의 법칙",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/14157635-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=334061481",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "Same as Ever",
+      "author": [
+        "Morgan Housel"
+      ],
+      "url": "https://series.naver.com/ebook/detail.series?productNo=10979820",
+      "coverAsset": "covers/book_028.webp",
+      "sourceTitle": "불변의 법칙",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "경제",
+        "인간행동"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=10979820"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 불변의 법칙. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_029",
+      "title": "자본론",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Zentralbibliothek_Z%C3%BCrich_Das_Kapital_Marx_1867.jpg/330px-Zentralbibliothek_Z%C3%BCrich_Das_Kapital_Marx_1867.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Das_Kapital",
+      "originalTitle": "Das Kapital",
+      "imageName": "Zentralbibliothek_Zürich_Das_Kapital_Marx_1867.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_029.webp",
+      "tags": [
+        "경제",
+        "고전"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_030",
+      "title": "국부론",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Wealth_of_Nations.jpg/330px-Wealth_of_Nations.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Wealth_of_Nations",
+      "originalTitle": "The Wealth of Nations",
+      "imageName": "Wealth_of_Nations.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_030.webp",
+      "tags": [
+        "경제",
+        "고전"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_031",
+      "title": "군주론",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Nicolo_Machiavelli%2C_Il_Principe%2C_1550%2C_title_page.jpg/330px-Nicolo_Machiavelli%2C_Il_Principe%2C_1550%2C_title_page.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Prince",
+      "originalTitle": "The Prince",
+      "imageName": "Nicolo_Machiavelli,_Il_Principe,_1550,_title_page.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3747563",
+      "coverAsset": "covers/book_031.webp",
+      "tags": [
+        "정치",
+        "고전"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3747563"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지 확인: 군주론. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_032",
+      "title": "국가",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Politeia_beginning._Codex_Parisinus_graecus_1807.jpg/330px-Politeia_beginning._Codex_Parisinus_graecus_1807.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Republic_%28Plato%29",
+      "originalTitle": "Republic (Plato)",
+      "imageName": "Politeia_beginning._Codex_Parisinus_graecus_1807.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_032.webp",
+      "tags": [
+        "철학",
+        "고전"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_033",
+      "title": "니코마코스 윤리학",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Aristotelis_De_Moribus_ad_Nicomachum.jpg/330px-Aristotelis_De_Moribus_ad_Nicomachum.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Nicomachean_Ethics",
+      "originalTitle": "Nicomachean Ethics",
+      "imageName": "Aristotelis_De_Moribus_ad_Nicomachum.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=374576",
+      "coverAsset": "covers/book_033.webp",
+      "tags": [
+        "철학",
+        "윤리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=374576"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 니코마코스 윤리학. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_034",
+      "title": "명상록",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Marcus_Aurelius._De_seipso%2C_seu_vita_sua_%28Xylander%2C_1558%29.jpg/330px-Marcus_Aurelius._De_seipso%2C_seu_vita_sua_%28Xylander%2C_1558%29.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Meditations",
+      "originalTitle": "Meditations",
+      "imageName": "Marcus_Aurelius._De_seipso,_seu_vita_sua_(Xylander,_1558).jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3552312",
+      "coverAsset": "covers/book_034.webp",
+      "tags": [
+        "철학",
+        "고전"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3552312"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 명상록. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_035",
+      "title": "자유론",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/On_Liberty_%28first_edition_title_page_via_facsimile%29.jpg/330px-On_Liberty_%28first_edition_title_page_via_facsimile%29.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/On_Liberty",
+      "originalTitle": "On Liberty",
+      "imageName": "On_Liberty_(first_edition_title_page_via_facsimile).jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=5057673",
+      "coverAsset": "covers/book_035.webp",
+      "tags": [
+        "철학",
+        "자유"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=5057673"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 자유론. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_036",
+      "title": "사회계약론",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Social_contract_rousseau_page.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Social_Contract",
+      "originalTitle": "The Social Contract",
+      "imageName": "Social_contract_rousseau_page.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=359685",
+      "coverAsset": "covers/book_036.webp",
+      "tags": [
+        "정치",
+        "고전"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=359685"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 사회계약론. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_037",
+      "title": "월든",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Walden_Thoreau.jpg/330px-Walden_Thoreau.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Walden",
+      "originalTitle": "Walden",
+      "imageName": "Walden_Thoreau.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=1008792",
+      "coverAsset": "covers/book_037.webp",
+      "tags": [
+        "에세이",
+        "자연"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=1008792"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지 확인: 월든. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_038",
+      "title": "예루살렘의 아이히만",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Eichmann_in_Jerusalem_book_cover.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Eichmann_in_Jerusalem",
+      "originalTitle": "Eichmann in Jerusalem",
+      "imageName": "Eichmann_in_Jerusalem_book_cover.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_038.webp",
+      "tags": [
+        "철학",
+        "역사"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_039",
+      "title": "감시와 처벌",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/b/be/Discipline_and_Punish_%28French_edition%29.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Discipline_and_Punish",
+      "originalTitle": "Discipline and Punish",
+      "imageName": "Discipline_and_Punish_(French_edition).jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_039.webp",
+      "tags": [
+        "철학",
+        "사회"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_040",
+      "title": "순수이성비판",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/8462052-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=669748",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "Critique of Pure Reason (The Cambridge Edition of the Works of Immanuel Kant)",
+      "author": [
+        "Immanuel Kant"
+      ],
+      "url": "https://series.naver.com/ebook/detail.series?productNo=10208942",
+      "coverAsset": "covers/book_040.webp",
+      "sourceTitle": "순수이성비판 1",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "철학",
+        "인식론"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=10208942"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 순수이성비판. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_041",
+      "title": "차라투스트라는 이렇게 말했다",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Also_sprach_Zarathustra._Ein_Buch_f%C3%BCr_Alle_und_Keinen._In_drei_Theilen.jpg/330px-Also_sprach_Zarathustra._Ein_Buch_f%C3%BCr_Alle_und_Keinen._In_drei_Theilen.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Thus_Spoke_Zarathustra",
+      "originalTitle": "Thus Spoke Zarathustra",
+      "imageName": "Also_sprach_Zarathustra._Ein_Buch_für_Alle_und_Keinen._In_drei_Theilen.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=559268",
+      "coverAsset": "covers/book_041.webp",
+      "tags": [
+        "철학",
+        "고전"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=559268"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지 확인: 차라투스트라는 이렇게 말했다 (세계문학전집 94). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_042",
+      "title": "도덕의 계보",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Genealogie_der_Moral_cover.gif",
+      "sourceUrl": "https://en.wikipedia.org/wiki/On_the_Genealogy_of_Morality",
+      "originalTitle": "On the Genealogy of Morality",
+      "imageName": "Genealogie_der_Moral_cover.gif",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=8821339",
+      "coverAsset": "covers/book_042.webp",
+      "tags": [
+        "철학",
+        "윤리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=8821339"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 도덕의 계보. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_043",
+      "title": "우리는 왜 잠을 자야 할까",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/94/Why_We_Sleep_book_cover.png",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Why_We_Sleep",
+      "originalTitle": "Why We Sleep",
+      "imageName": "Why_We_Sleep_book_cover.png",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_043.webp",
+      "tags": [
+        "건강",
+        "뇌과학"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_044",
+      "title": "도파민네이션",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://covers.openlibrary.org/b/id/11757830-M.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=291250560",
+      "sourceProvider": "알라딘 도서 정보",
+      "originalTitle": "Dopamine Nation",
+      "author": [
+        "Anna Lembke"
+      ],
+      "url": "",
+      "coverAsset": "covers/book_044.webp",
+      "sourceTitle": "도파민네이션",
+      "imageNote": "국문판 단행본 표지",
+      "tags": [
+        "심리",
+        "중독"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_045",
+      "title": "몸은 기억한다",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/9/91/TheBodyKeepstheScore.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Body_Keeps_the_Score",
+      "originalTitle": "The Body Keeps the Score",
+      "imageName": "TheBodyKeepstheScore.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_045.webp",
+      "tags": [
+        "심리",
+        "트라우마"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_046",
+      "title": "소유냐 존재냐",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/1/14/Tohaveortobe.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/To_Have_or_to_Be%3F",
+      "originalTitle": "To Have or to Be?",
+      "imageName": "Tohaveortobe.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_046.webp",
+      "tags": [
+        "철학",
+        "심리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_047",
+      "title": "사랑의 기술",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/5/5e/The_Art_of_Loving.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Art_of_Loving",
+      "originalTitle": "The Art of Loving",
+      "imageName": "The_Art_of_Loving.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "",
+      "coverAsset": "covers/book_047.webp",
+      "tags": [
+        "심리",
+        "사랑"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "book_048",
+      "title": "미움받을 용기",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://d28hgpri8am2if.cloudfront.net/book_images/onix/cvr9781501197277/the-courage-to-be-disliked-9781501197277_lg.jpg",
+      "sourceUrl": "https://www.simonandschuster.com/books/The-Courage-to-Be-Disliked/Ichiro-Kishimi/9781501197277",
+      "sourceProvider": "Simon & Schuster",
+      "originalTitle": "The Courage to Be Disliked",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=9300956",
+      "coverAsset": "covers/book_048.webp",
+      "tags": [
+        "심리",
+        "자기계발"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=9300956"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지 확인: 미움받을 용기200만 부 기념 스페셜 에디션. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_049",
+      "title": "물고기는 존재하지 않는다",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/1/1b/Miller_memoir.webp",
+      "sourceUrl": "https://en.wikipedia.org/wiki/Why_Fish_Don%27t_Exist",
+      "originalTitle": "Why Fish Don't Exist",
+      "imageName": "Miller_memoir.webp",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=8119532",
+      "coverAsset": "covers/book_049.webp",
+      "tags": [
+        "과학",
+        "에세이"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=8119532"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 물고기는 존재하지 않는다. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "book_050",
+      "title": "여섯 번째 대멸종",
+      "category": "일반 도서",
+      "progressUnit": "쪽",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "coverUrl": "https://upload.wikimedia.org/wikipedia/en/0/07/Sixth-extinction-nonfiction-book-kobert.jpg",
+      "sourceUrl": "https://en.wikipedia.org/wiki/The_Sixth_Extinction%3A_An_Unnatural_History",
+      "originalTitle": "The Sixth Extinction: An Unnatural History",
+      "imageName": "Sixth-extinction-nonfiction-book-kobert.jpg",
+      "sourceProvider": "Wikipedia",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=13391794",
+      "coverAsset": "covers/book_050.webp",
+      "tags": [
+        "환경",
+        "과학"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=13391794"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 여섯 번째 대멸종. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_001",
+      "title": "여행의 이유",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/33763/31/cover200/s332036339_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=337633173",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "여행의 이유 (개정증보판)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_001.webp",
+      "tags": [
+        "에세이",
+        "여행"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_002",
+      "title": "나는 나로 살기로 했다",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=8159236",
+      "coverUrl": "https://image.aladin.co.kr/product/35516/57/cover200/k212036764_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=355165726",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "나는 나로 살기로 했다 (영미권 출간 기념 특별판)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_002.webp",
+      "tags": [
+        "에세이",
+        "자존감"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=8159236"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 나는 나로 살기로 했다. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_003",
+      "title": "하마터면 열심히 살 뻔했다",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/33999/86/cover200/k672930658_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=339998630",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "하마터면 열심히 살 뻔했다",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_003.webp",
+      "tags": [
+        "에세이",
+        "일상"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_004",
+      "title": "애쓰지 않고 편안하게",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=5132746",
+      "coverUrl": "https://image.aladin.co.kr/product/28170/35/cover200/k682835560_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=281703533",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "애쓰지 않고 편안하게 (20만 부 기념 에디션)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_004.webp",
+      "tags": [
+        "에세이",
+        "관계"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=5132746"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 애쓰지 않고 편안하게. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_005",
+      "title": "잘했고 잘하고 있고 잘 될 것이다",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=6340654",
+      "coverUrl": "https://image.aladin.co.kr/product/37568/18/cover200/k012032527_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=375681810",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "잘했고 잘하고 있고 잘 될 것이다 (아마존 베스트셀러 기념 전면 개정판)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_005.webp",
+      "tags": [
+        "에세이",
+        "위로"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=6340654"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 잘했고 잘하고 있고 잘 될 것이다. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_006",
+      "title": "기분이 태도가 되지 않게",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/40097/95/cover200/k182130255_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=400979516",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "기분이 태도가 되지 않게 (헬로키티 에디션, 레드버전)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_006.webp",
+      "tags": [
+        "심리",
+        "감정"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_007",
+      "title": "어른의 행복은 조용하다",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=11810907",
+      "coverUrl": "https://image.aladin.co.kr/product/39359/74/cover200/k462139760_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=393597412",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "어른의 행복은 조용하다 (40만 부 기념 스페셜 리커버)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_007.webp",
+      "tags": [
+        "에세이",
+        "행복"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=11810907"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 어른의 행복은 조용하다. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_008",
+      "title": "보통의 언어들",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=10316738",
+      "coverUrl": "https://image.aladin.co.kr/product/32494/44/cover200/k962935603_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=324944449",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "보통의 언어들 (개정증보판 포레스트 에디션)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_008.webp",
+      "tags": [
+        "에세이",
+        "언어"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=10316738"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 보통의 언어들 (나를 숨 쉬게 하는, 개정증보판 포레스트 에디션). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_009",
+      "title": "언어의 온도",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/25260/11/cover200/k322633102_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=252601115",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "언어의 온도 (170만부 기념 에디션)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_009.webp",
+      "tags": [
+        "에세이",
+        "언어"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_010",
+      "title": "말의 품격",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/34047/99/cover200/8997092774_3.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=340479968",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "말의 품격 (7주년 기념 플라워 에디션)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_010.webp",
+      "tags": [
+        "자기계발",
+        "소통"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_011",
+      "title": "모든 순간이 너였다",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/31182/17/cover200/k072831858_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=311821714",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "모든 순간이 너였다",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_011.webp",
+      "tags": [
+        "에세이",
+        "사랑"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_012",
+      "title": "너무 잘하려고 애쓰지 마라",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=8636488",
+      "coverUrl": "https://image.aladin.co.kr/product/29566/59/cover200/k702837352_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=295665964",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "너무 잘하려고 애쓰지 마라",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_012.webp",
+      "tags": [
+        "시",
+        "위로"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=8636488"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 너무 잘하려고 애쓰지 마라. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_013",
+      "title": "어떻게 살 것인가",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=580359",
+      "coverUrl": "https://image.aladin.co.kr/product/2398/18/cover200/8965132282_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=23981862",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "어떻게 살 것인가",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_013.webp",
+      "tags": [
+        "철학",
+        "에세이"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=580359"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 어떻게 살 것인가. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_014",
+      "title": "꽃을 보듯 너를 본다",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/6216/39/cover200/k852433226_3.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=62163905",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "꽃을 보듯 너를 본다",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_014.webp",
+      "tags": [
+        "시",
+        "사랑"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_015",
+      "title": "서랍에 저녁을 넣어 두었다",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=13938524",
+      "coverUrl": "https://image.aladin.co.kr/product/3335/59/cover200/8932024634_3.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=33355947",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "서랍에 저녁을 넣어 두었다",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_015.webp",
+      "tags": [
+        "시",
+        "문학"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=13938524"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 서랍에 저녁을 넣어 두었다. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_016",
+      "title": "하늘과 바람과 별과 시",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=469930",
+      "coverUrl": "https://image.aladin.co.kr/product/10184/68/cover200/8994796738_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=101846869",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "하늘과 바람과 별과 시",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_016.webp",
+      "tags": [
+        "시",
+        "고전"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=469930"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지 확인: 하늘과 바람과 별과 시. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_017",
+      "title": "죽고 싶지만 떡볶이는 먹고 싶어",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3466763",
+      "coverUrl": "https://image.aladin.co.kr/product/15136/29/cover200/k962533360_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=151362923",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "죽고 싶지만 떡볶이는 먹고 싶어",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_017.webp",
+      "tags": [
+        "에세이",
+        "심리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3466763"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 죽고 싶지만 떡볶이는 먹고 싶어 (백세희 에세이). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_018",
+      "title": "죽고 싶지만 떡볶이는 먹고 싶어 2",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=4302146",
+      "coverUrl": "https://image.aladin.co.kr/product/19054/22/cover200/k082635297_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=190542226",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "죽고 싶지만 떡볶이는 먹고 싶어 2",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_018.webp",
+      "tags": [
+        "에세이",
+        "심리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=4302146"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 죽고 싶지만 떡볶이는 먹고 싶어 2. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_019",
+      "title": "우울할 땐 뇌 과학",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3353286",
+      "coverUrl": "https://image.aladin.co.kr/product/13494/71/cover200/k052532504_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=134947105",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "우울할 땐 뇌 과학",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_019.webp",
+      "tags": [
+        "뇌과학",
+        "심리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3353286"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 우울할 땐 뇌 과학. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_020",
+      "title": "나는 왜 네 말이 힘들까",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=14628254",
+      "coverUrl": "https://image.aladin.co.kr/product/39872/77/cover200/k742130313_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=398727715",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "나는 왜 네 말이 힘들까",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_020.webp",
+      "tags": [
+        "심리",
+        "소통"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=14628254"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 나는 왜 네 말이 힘들까. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_021",
+      "title": "당신이 옳다",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=14095162",
+      "coverUrl": "https://image.aladin.co.kr/product/16938/73/cover200/s782534590_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=169387318",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "당신이 옳다",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_021.webp",
+      "tags": [
+        "심리",
+        "공감"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=14095162"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 당신이 옳다 (정혜신의 적정심리학). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_022",
+      "title": "오은영의 화해",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=6350551",
+      "coverUrl": "https://image.aladin.co.kr/product/28980/35/cover200/k672836028_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=289803563",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "오은영의 화해 (리커버)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_022.webp",
+      "tags": [
+        "심리",
+        "가족"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=6350551"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 오은영의 화해 (상처받은 내면의 ‘나’와 마주하는 용기). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_023",
+      "title": "어떻게 말해줘야 할까",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=5635936",
+      "coverUrl": "https://image.aladin.co.kr/product/28011/89/cover200/893490772x_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=280118952",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "[큰글자책] 어떻게 말해줘야 할까 1",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_023.webp",
+      "tags": [
+        "육아",
+        "소통"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=5635936"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 어떻게 말해줘야 할까. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_024",
+      "title": "김미경의 마흔 수업",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=9417357",
+      "coverUrl": "https://image.aladin.co.kr/product/32921/35/cover200/k392936932_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=329213535",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "김미경의 마흔 수업 확장판",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_024.webp",
+      "tags": [
+        "자기계발",
+        "인생"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=9417357"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 김미경의 마흔 수업 (이미 늦었다고 생각하는 당신을 위한). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_025",
+      "title": "역행자",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=9800621",
+      "coverUrl": "https://image.aladin.co.kr/product/31730/9/cover200/k162936876_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=317300995",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "역행자 확장판",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_025.webp",
+      "tags": [
+        "자기계발",
+        "습관"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=9800621"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지 확인: 역행자 확장판 (돈·시간·운명으로부터 완전한 자유를 얻는 7단계 인생 공략집). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_026",
+      "title": "세이노의 가르침",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/34384/99/cover200/k802932404_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=343849938",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "[큰글자도서] 세이노의 가르침 1",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_026.webp",
+      "tags": [
+        "자기계발",
+        "경제"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_027",
+      "title": "돈의 속성",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=5197464",
+      "coverUrl": "https://image.aladin.co.kr/product/35910/69/cover200/k412037592_3.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=359106915",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "돈의 속성 (400쇄 리커버 에디션)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_027.webp",
+      "tags": [
+        "경제",
+        "금융교육"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=5197464"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 돈의 속성(400쇄 리커버에디션). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_028",
+      "title": "돈 공부는 처음이라",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/31939/43/cover200/k112833152_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=319394334",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "돈 공부는 처음이라",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_028.webp",
+      "tags": [
+        "경제",
+        "금융교육"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_029",
+      "title": "월급쟁이 부자로 은퇴하라",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=8595297",
+      "coverUrl": "https://image.aladin.co.kr/product/29637/94/cover200/8925578158_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=296379470",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "월급쟁이 부자로 은퇴하라 (10만 부 돌파 기념 증보판)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_029.webp",
+      "tags": [
+        "경제",
+        "부동산"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=8595297"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 월급쟁이 부자로 은퇴하라 (3년 만에 30년 치 연봉을 번 김 과장의 시스템 마련법). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_030",
+      "title": "부의 인문학",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=8256586",
+      "coverUrl": "https://image.aladin.co.kr/product/28967/26/cover200/k032836725_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=289672648",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "부의 인문학 (20만부 기념 개정증보판)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_030.webp",
+      "tags": [
+        "경제",
+        "인문"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=8256586"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 부의 인문학 (20만부 기념 개정증보판,슈퍼리치의 서재에서 찾아낸 부자의 길). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_031",
+      "title": "부의 시나리오",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=6304931",
+      "coverUrl": "https://image.aladin.co.kr/product/27216/92/cover200/k342732290_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=272169233",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "부의 시나리오",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_031.webp",
+      "tags": [
+        "경제",
+        "투자"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=6304931"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 부의 시나리오. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_032",
+      "title": "부자 아빠의 투자가이드",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/24/77/cover200/8982732640_3.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=247785",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "부자 아빠의 투자 가이드",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_032.webp",
+      "tags": [
+        "경제",
+        "투자"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_033",
+      "title": "유시민의 글쓰기 특강",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3924322",
+      "coverUrl": "https://image.aladin.co.kr/product/5491/63/cover200/8965133521_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=54916390",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "유시민의 글쓰기 특강",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_033.webp",
+      "tags": [
+        "글쓰기",
+        "인문"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3924322"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 유시민의 글쓰기 특강 (유시민의 30년 베스트셀러 영업기밀!). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_034",
+      "title": "문과 남자의 과학 공부",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=10024847",
+      "coverUrl": "https://image.aladin.co.kr/product/31877/37/cover200/k982833431_3.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=318773745",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "문과 남자의 과학 공부",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_034.webp",
+      "tags": [
+        "과학",
+        "인문"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=10024847"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 문과 남자의 과학 공부 (나는 무엇이고 왜 존재하며 어디로 가는가?). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_035",
+      "title": "역사의 역사",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/14944/52/cover200/8971998555_3.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=149445257",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "역사의 역사",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_035.webp",
+      "tags": [
+        "역사",
+        "인문"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_036",
+      "title": "나의 한국현대사",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/26075/76/cover200/897199908x_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=260757688",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "나의 한국현대사 1959-2020",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_036.webp",
+      "tags": [
+        "역사",
+        "한국사"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_037",
+      "title": "거꾸로 읽는 세계사",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/28182/0/cover200/k502835770_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=281820039",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "거꾸로 읽는 세계사",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_037.webp",
+      "tags": [
+        "역사",
+        "세계사"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_038",
+      "title": "지적 대화를 위한 넓고 얕은 지식",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=4899948",
+      "coverUrl": "https://image.aladin.co.kr/product/22872/79/cover200/k992636841_3.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=228727924",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "지적 대화를 위한 넓고 얕은 지식 1",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_038.webp",
+      "tags": [
+        "인문",
+        "교양"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=4899948"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 지적 대화를 위한 넓고 얕은 지식 1. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_039",
+      "title": "지적 대화를 위한 넓고 얕은 지식 2",
+      "category": "일반 도서",
+      "platform": "미지정",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "",
+      "coverUrl": "https://image.aladin.co.kr/product/22872/85/cover200/k912636841_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=228728501",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "지적 대화를 위한 넓고 얕은 지식 2",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_039.webp",
+      "tags": [
+        "인문",
+        "교양"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [],
+      "metadataNote": "동일 원작의 정식 제공 페이지를 확인하지 못해 플랫폼을 미지정으로 표시합니다. 미제공 확정은 아니에요.",
+      "statusScope": "해당 없음",
+      "platformRole": "제공처 미확인"
+    },
+    {
+      "id": "v06_6_040",
+      "title": "지적 대화를 위한 넓고 얕은 지식 제로",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=4849978",
+      "coverUrl": "https://image.aladin.co.kr/product/21984/15/cover150/s612035274_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=219841523",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "지적 대화를 위한 넓고 얕은 지식 : 제로 편",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_040.webp",
+      "tags": [
+        "인문",
+        "철학"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=4849978"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지 확인: 지적 대화를 위한 넓고 얕은 지식: 제로 편 0. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_041",
+      "title": "떨림과 울림",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=3884685",
+      "coverUrl": "https://image.aladin.co.kr/product/17299/89/cover200/8962622505_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=172998958",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "떨림과 울림",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_041.webp",
+      "tags": [
+        "과학",
+        "물리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=3884685"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 떨림과 울림. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_042",
+      "title": "열두 발자국",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=9953447",
+      "coverUrl": "https://image.aladin.co.kr/product/30890/67/cover200/k582831387_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=308906700",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "열두 발자국 (리커버 에디션)",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_042.webp",
+      "tags": [
+        "뇌과학",
+        "인간행동"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=9953447"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 열두 발자국 (리커버 에디션) (생각의 모험으로 지성의 숲으로 지도 밖의 세계로 이끄는 열두 번의 강의). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_043",
+      "title": "정리하는 뇌",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=4348168",
+      "coverUrl": "https://image.aladin.co.kr/product/6176/20/cover200/893783765x_2.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=61762093",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "정리하는 뇌",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_043.webp",
+      "tags": [
+        "뇌과학",
+        "정리"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=4348168"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 정리하는 뇌 (디지털 시대, 정보와 선택 과부하로 뒤엉킨 머릿속과 일상을 정리하는 기술). 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "v06_6_044",
+      "title": "왜 세계의 절반은 굶주리는가?",
+      "category": "일반 도서",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "모름",
+      "progressUnit": "쪽",
+      "url": "https://series.naver.com/ebook/detail.series?productNo=2299469",
+      "coverUrl": "https://image.aladin.co.kr/product/7964/67/cover200/k042434338_1.jpg",
+      "sourceUrl": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=79646753",
+      "sourceProvider": "알라딘 도서 정보",
+      "sourceTitle": "왜 세계의 절반은 굶주리는가?",
+      "imageNote": "",
+      "coverAsset": "covers/v06_6_044.webp",
+      "tags": [
+        "사회",
+        "빈곤"
+      ],
+      "checkedAt": "2026-11-20",
+      "tagSource": "편집 분류",
+      "metadataSources": [
+        "https://series.naver.com/ebook/detail.series?productNo=2299469"
+      ],
+      "metadataNote": "시리즈 e북 상세 페이지의 제목·저자와 구매 버튼 확인: 왜 세계의 절반은 굶주리는가?. 원래 표지와 번역·판본이 다를 수 있어요.",
+      "statusScope": "해당 없음",
+      "platformRole": "공식 e북 페이지 확인"
+    },
+    {
+      "id": "series_novel_14997641",
+      "title": "선협의 진화하는 참새가 되었다 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14997641",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14997641",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20261110_69/pocket_1794295034882wW6YR_JPEG/%BC%B1%C7%F9%C0%C7_%C1%F8%C8%AD%C7%CF%B4%C2_%C2%FC%BB%F5%B0%A1_%B5%C7%BE%FA%B4%D9_%C3%D6%C1%BE_%C5%B8%C0%CC%C6%B2%C6%F7%C7%D4_%282%29.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 1위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_13958113",
+      "title": "멸귀수도전 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=13958113",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=13958113",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260519_299/pocket_1779152400222DR3WL_JPEG/693498_%B4%EB%C7%A5_%BD%E6%B3%D7%C0%CF%28%C7%A5%C1%F6%29.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 2위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14318681",
+      "title": "회장님, 신점 보시려면 줄부터 서세요",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14318681",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14318681",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260617_265/pocket_1781667191731sSr5e_JPEG/%C8%B8%C0%E5%B4%D4_%BD%C5%C1%A1_%BA%B8%BD%C3%B7%C1%B8%E9_%C1%D9%BA%CE%C5%CD_%BC%AD%BC%BC%BF%E4_%C3%D6%C1%BE.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 3위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_13739637",
+      "title": "중세 이단왕이 발전을 너무 잘함",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=13739637",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=13739637",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260205_135/pocket_1770258417968dIedB_JPEG/midageking.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 4위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_3713078",
+      "title": "재혼 황후 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "완결",
+      "url": "https://series.naver.com/novel/detail.series?productNo=3713078",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=3713078",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20261119_3/pocket_1795057274419oI1wG_JPEG/690x1000_C_%BA%B9%BB%E7_%281%29.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 5위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_4130558",
+      "title": "화산귀환 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=4130558",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=4130558",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260526_138/pocket_1779771698447wx7hj_JPEG/%C3%B5%B8%B6%C7%A5%C1%F6%28850x1250%29.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 6위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_8981942",
+      "title": "절대회귀 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=8981942",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=8981942",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20230105_236/pocket_1672891041689Lt5ft_JPEG/%C0%FD%B4%EB%C8%B8%B1%CD.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 7위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14783502",
+      "title": "북해빙궁의 소궁주가 되었다 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14783502",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14783502",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260923_121/pocket_1790123793642NMsPC_JPEG/%BA%CF%C7%D8%BA%F9%B1%C3%C0%C7_%BC%D2%B1%C3%C1%D6%B0%A1_%B5%C7%BE%FA%B4%D9.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 8위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14256868",
+      "title": "시간 정지 능력으로 탑 등반",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14256868",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14256868",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260604_182/pocket_1780553998041Bc8Hw_JPEG/%BD%C3%B0%A3_%C1%A4%C1%F6_%B4%C9%B7%C2%C0%B8%B7%CE_%C5%BE_%B5%EE%B9%DD_%C5%B8%C0%CC%C6%B2_%C3%D6%C1%BE.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 9위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14984114",
+      "title": "교수님과 선을 넘으면 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "완결",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14984114",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14984114",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20261110_95/pocket_17942976111622BSus_JPEG/cover.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 10위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14243509",
+      "title": "진문장생 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14243509",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14243509",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260609_85/pocket_1780972924461AhNMT_JPEG/%C1%F8%B9%AE%C0%E5%BB%FD_1200_%BF%F8%BA%BB.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 11위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14970882",
+      "title": "전능의 침술로 회귀했다",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14970882",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14970882",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20261105_122/pocket_1793857401011mFVb5_JPEG/%C7%A5%C1%F6_%C0%FC%B4%C9%C0%C7_%C4%A7%BC%FA%B7%CE_%C8%B8%B1%CD%C7%DF%B4%D9%28%B4%EB%C0%DB%BB%EC%29.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 12위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14388718",
+      "title": "헬 난이도에서 숙박업합니다 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14388718",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14388718",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260629_69/pocket_17827014190404JQr9_JPEG/cover.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 13위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14239265",
+      "title": "로제타 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "완결",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14239265",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14239265",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260530_109/pocket_1780095604601p35BB_JPEG/%C3%D6%C1%BE%BA%BB_%B7%CE%C1%A6%C5%B8_%BF%CF%BC%BA%C7%A5%C1%F6.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 14위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14980109",
+      "title": "시골 보건소 의사가 힐러로 각성함",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14980109",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14980109",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20261106_177/pocket_1793944342550SAzxC_JPEG/%BD%C3%B0%F1_%BA%B8%B0%C7%BC%D2_%C0%C7%BB%E7%B0%A1_%C8%FA%B7%AF%B7%CE_%B0%A2%BC%BA%C7%D4_%C5%B8%C0%CC%C6%B2_%C3%D6%C1%BE.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 15위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14360304",
+      "title": "프롤로그에서 30년이 흘렀다 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "완결",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14360304",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14360304",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20260714_118/pocket_178401347823557rto_JPEG/%C7%C1%B7%D1%B7%CE%B1%D7%BF%A1%BC%AD_30%B3%E2%C0%CC_%C8%EA%B7%B6%B4%D9.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 16위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14987937",
+      "title": "법이 안 죽이길래 그냥 내가 죽임",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14987937",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14987937",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20261109_140/pocket_1794206338408BhRzD_JPEG/%B9%FD%C0%CC_%BE%C8_%C1%D7%C0%CC%B1%E6%B7%A1_%B1%D7%B3%C9_%B3%BB%B0%A1_%C1%D7%C0%D3_%C5%B8%C0%CC%C6%B2_%C3%D6%C1%BE.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 17위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14895385",
+      "title": "국가에게 버림받은 탱커는 재앙급 각성자",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14895385",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14895385",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20261020_90/pocket_1792468685576BoHKw_JPEG/cover%28naver%29.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 18위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "series_novel_14800755",
+      "title": "헌터명가 초월급 망나니가 다 독식함 [독점]",
+      "category": "웹소설",
+      "progressUnit": "화",
+      "platform": "네이버 시리즈",
+      "days": [],
+      "status": "연재 중",
+      "url": "https://series.naver.com/novel/detail.series?productNo=14800755",
+      "sourceUrl": "https://series.naver.com/novel/detail.series?productNo=14800755",
+      "coverUrl": "https://comicthumb-phinf.pstatic.net/20261001_162/pocket_1790854637818G1RjC_JPEG/cover.jpg?type=m260",
+      "checkedAt": "2026-11-20",
+      "metadataNote": "네이버 시리즈 웹소설 일간 전체장르 인기순 19위에서 선정. 작품 상세 페이지 확인.",
+      "sourceProvider": "네이버 시리즈",
+      "tags": []
+    },
+    {
+      "id": "kmas_e2fd5959b9b72053baf473dc",
+      "title": "몽홀",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=644112",
+      "tags": [
+        "액션"
+      ],
+      "description": "웹툰 · 액션\n작가 장태산",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 5위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_7ca75d47ed43f5df0e6d71b1",
+      "title": "일타강사 백사부",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=779632",
+      "tags": [
+        "무협"
+      ],
+      "description": "웹툰 · 무협\n작가 오리보리",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 6위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_f4ea94618e44f95a0aeb5729",
+      "title": "똑 닮은 딸",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=774866",
+      "tags": [
+        "스릴러",
+        "공포"
+      ],
+      "description": "웹툰 · 스릴러/공포\n작가 이담",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 7위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_e720cdccc0608439a91bd4ba",
+      "title": "작전명 순정",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=793275",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "웹툰 · 로맨스/순정\n작가 들덤",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 9위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_48d268b5d80f7ac6801f04ca",
+      "title": "66666년 만에 환생한 흑마법사",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=775141",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 파사",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 10위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_f5a59180ba0d6fbae8446937",
+      "title": "아카데미의 천재칼잡이",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=813564",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 시치",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 11위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_4c68b7267dbc1542a2806102",
+      "title": "할배무사와 지존 손녀",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=817246",
+      "tags": [
+        "무협"
+      ],
+      "description": "웹툰 · 무협\n작가 김명현",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 11위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_d94415e123e396607d8b87f4",
+      "title": "회귀수선전",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=839827",
+      "tags": [
+        "무협"
+      ],
+      "description": "웹툰 · 무협\n작가 김무현",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 13위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_02170eb36361cb775f3a4903",
+      "title": "미래의 골동품 가게",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=742105",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 구아진",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 13위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_5bc181af4ce8b34a622e444e",
+      "title": "여자사람친구",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=835693",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "웹툰 · 로맨스/순정\n작가 이상돌",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 14위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_5c4ff394b6664e28c47a965d",
+      "title": "천중용문",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=835116",
+      "tags": [
+        "무협"
+      ],
+      "description": "웹툰 · 무협\n작가 묵지",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 15위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_7cdb1c69b03fa1765b21dc98",
+      "title": "회귀한 공작가의 막내도련님은 암살자",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=821195",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 스윙뱃",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 15위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_21f237599759ffb392f8835b",
+      "title": "작두",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=828294",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 POGO",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 15위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_c1555fa264539204381c4cd8",
+      "title": "여우놀이",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=768469",
+      "tags": [
+        "드라마"
+      ],
+      "description": "웹툰 · 드라마\n작가 황혜진",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 16위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_47be2adc61fcf735bfaac315",
+      "title": "시리도록 불꽃처럼",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=834686",
+      "tags": [
+        "무협"
+      ],
+      "description": "웹툰 · 무협\n작가 김인호",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 16위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_988afd3501c8818e05b18726",
+      "title": "이세계 캠핑으로 힐링 라이프",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=823971",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 맹깐",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 16위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_a92716c08d570f4bb29f62b4",
+      "title": "백작가의 비밀스런 시녀님",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=830106",
+      "tags": [
+        "로판"
+      ],
+      "description": "웹툰 · 로판\n작가 MIDNIGHT STUDIO",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 16위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_4935c6f77bcd1d8a1b54cc6c",
+      "title": "축구천재로 오해받는 중입니다",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=835119",
+      "tags": [
+        "스포츠"
+      ],
+      "description": "웹툰 · 스포츠\n작가 이보테",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 17위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_37ae16e99ed20eba16f17a57",
+      "title": "현실퀘스트",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=783888",
+      "tags": [
+        "액션"
+      ],
+      "description": "웹툰 · 액션\n작가 태성",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 17위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_05c40de8aedee39af4b9aed0",
+      "title": "나쁜사람",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=750184",
+      "tags": [
+        "개그"
+      ],
+      "description": "웹툰 · 개그\n작가 둠스",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 17위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_608afa7b8d94123494180325",
+      "title": "귀환했는데 입대 전날이다",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=807393",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 오코믹",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 18위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_6f58d1a377c1bf780a0ac59f",
+      "title": "신마 환생",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=843194",
+      "tags": [
+        "무협"
+      ],
+      "description": "웹툰 · 무협\n작가 동동이",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 19위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_4cf748aba43fbb0e0fe1fc29",
+      "title": "사형집행관",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=822765",
+      "tags": [
+        "액션"
+      ],
+      "description": "웹툰 · 액션\n작가 박범진",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 19위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_4a33a4484e4208e3fe9b5b7a",
+      "title": "어느 마법사의 식당",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=818888",
+      "tags": [
+        "소년"
+      ],
+      "description": "웹툰 · 소년\n작가 스튜디오 이너스",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 19위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_b10b365239655419fbf816af",
+      "title": "영업 천재가 되었다",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=818780",
+      "tags": [
+        "드라마"
+      ],
+      "description": "웹툰 · 드라마\n작가 혜림",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 20위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_116502d8681db9242a63fa2a",
+      "title": "멸망한 가문의 회귀자",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=819946",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 성구",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 20위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_f890a3814c9800791f3a3e4e",
+      "title": "송이연 50살, 이혼 한 달 차",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=835206",
+      "tags": [
+        "드라마"
+      ],
+      "description": "웹툰 · 드라마\n작가 인유유",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 20위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_120b37c047e380b44221778d",
+      "title": "히어로 킬러",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=766563",
+      "tags": [
+        "액션"
+      ],
+      "description": "웹툰 · 액션\n작가 벌꿀",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 21위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_a1119ff86ff3954f35ccd175",
+      "title": "사시미 한 자루로 아카데미를 씹어먹음",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=829875",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 GMAN",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 21위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_9ebc7efa1fc4bb7a7b47254e",
+      "title": "말년용사",
+      "category": "웹툰",
+      "platform": "네이버웹툰",
+      "progressUnit": "화",
+      "days": [],
+      "status": "모름",
+      "url": "https://comic.naver.com/webtoon/list?titleId=773916",
+      "tags": [
+        "판타지"
+      ],
+      "description": "웹툰 · 판타지\n작가 신마니",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 네이버웹툰 요일별 인기순 22위",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_15f65ffdafd61e6a2717c6af",
+      "title": "쿵후보이 친미",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "무협"
+      ],
+      "description": "만화 · 무협\n작가 마에카와 다케시",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_07811f11e93b768d814a0776",
+      "title": "최애가 우리집에 왔다!",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "만화 · 로맨스/순정\n작가 신모토 신",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_59bd8e27b75c3b637a48b840",
+      "title": "촌구석 아저씨, 검성이 되다 외전 용쌍검의 궤적",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "판타지"
+      ],
+      "description": "만화 · 판타지\n작가 하자마 사사미",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_55d76ea4eea9a6e526cca11f",
+      "title": "촌구석 아저씨, 검성이 되다",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "판타지"
+      ],
+      "description": "만화 · 판타지\n작가 사토 카즈키",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_86ebd9b0481b9ee2c34c85b6",
+      "title": "이봐 선생님, 그거 모르지?",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "만화 · 로맨스/순정\n작가 아사노 아야",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_107dedfe457545b35a1ca669",
+      "title": "유희왕",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "판타지"
+      ],
+      "description": "만화 · 판타지\n작가 다카하시 카즈키",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_cb199fe77461767b92b9bac7",
+      "title": "어서 와 수평선",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "드라마"
+      ],
+      "description": "만화 · 드라마\n작가 와타베 타이요",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_53fcad2b61e4c774b0a45e21",
+      "title": "양지바른 셰어하우스",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "만화 · 로맨스/순정\n작가 코지마 미호코",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_c9401d9844aae2b98e8a0347",
+      "title": "악녀 교정 계획",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "만화 · 로맨스/순정\n작가 오기시로",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_71c1ae0408560bdeb35b8707",
+      "title": "아오아시",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "스포츠"
+      ],
+      "description": "만화 · 스포츠\n작가 코바야시 유고",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_726db66c140d74984344e956",
+      "title": "쓰레기 기둥서방 하나 군은 죽고 싶어 해",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "만화 · 로맨스/순정\n작가 아메코",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_3344da5f249110776312df0b",
+      "title": "다윈즈 게임",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "액션"
+      ],
+      "description": "만화 · 액션\n작가 FLIPFLOPs",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_4f3fdbf13f1f04f5140e4b42",
+      "title": "격기3반",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "액션"
+      ],
+      "description": "만화 · 액션\n작가 이학",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_6a5c70205cc545a1a60a8862",
+      "title": "W 줄리엣",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "만화 · 로맨스/순정\n작가 에무라",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_6b3187c6bed14307f69f3cc9",
+      "title": "후궁 의비전",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "로판"
+      ],
+      "description": "만화 · 로판\n작가 야모리 시키",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_ced8e85c598f672056839bf8",
+      "title": "추방당한 전생 중기사는 게임 지식으로 무쌍한다",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "판타지"
+      ],
+      "description": "만화 · 판타지\n작가 브로콜리",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_6e3e807f1468272e29cc317f",
+      "title": "진흙배 귀족 영애",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "드라마"
+      ],
+      "description": "만화 · 드라마\n작가 테라사토 칸",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_bc2f184bfb7f918adfb9f00f",
+      "title": "절벽 위의 꽃에는 욕망이 있다",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "BL"
+      ],
+      "description": "만화 · BL\n작가 카니우 마이",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_6d188a80bd74f3ff9c361d29",
+      "title": "요괴 학교의 선생님이 되었습니다!",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "개그"
+      ],
+      "description": "만화 · 개그\n작가 타나카 마이",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    },
+    {
+      "id": "kmas_aef22ce9f1d3168270f75298",
+      "title": "약혼 파기당했으니 마음대로 하기로 했다",
+      "category": "만화",
+      "platform": "미지정",
+      "progressUnit": "권",
+      "days": [],
+      "status": "모름",
+      "url": "",
+      "tags": [
+        "로맨스",
+        "순정"
+      ],
+      "description": "만화 · 로맨스/순정\n작가 사토 마츠",
+      "metadataNote": "출처 한국만화영상진흥원 만화규장각 · 출판사별 규장각 등록 목록",
+      "checkedAt": "2026-12-01"
+    }
+  ],
+  "kmasWeek": "2026-W49"
+}
