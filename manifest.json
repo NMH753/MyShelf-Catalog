@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 17,
-  "catalogUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/catalog-v17.json",
-  "sha256": "560211f00fd8464faba93658726a2e58d9da01c630ee83be5c7159f105b849b4"
+  "catalogVersion": 18,
+  "catalogUrl": "https://raw.githubusercontent.com/NMH753/MyShelf-Catalog/main/catalog-v18.json",
+  "sha256": "efc7ef86e347cc2d516ea8f631f4ff2bd137b6d908c6fe2258c60b14425ae32e"
 }
